@@ -1,273 +1,6 @@
 {
-  "scraped_at": "2026-12-13T22:50:55.944002+00:00",
+  "scraped_at": "2026-12-14T01:52:45.845404+00:00",
   "weeks": [
-    {
-      "week_start": "2026-12-07",
-      "days": [
-        {
-          "date": "2026-12-07",
-          "weekday": "Montag",
-          "soup": {
-            "name": "Trüffelschaum Suppe",
-            "desc": "Croutons",
-            "int": 2.5,
-            "ext": 5.0
-          },
-          "salads": [
-            {
-              "name": "Prosciutto-Birnen-Gorgonzola Salat",
-              "desc": ""
-            },
-            {
-              "name": "Süßkartoffel Salat | Quinoa-Ingwer-Labneh",
-              "desc": ""
-            },
-            {
-              "name": "Mini Pokebowl | Tofu",
-              "desc": ""
-            },
-            {
-              "name": "Gartenfrischer Blattsalat",
-              "desc": ""
-            }
-          ],
-          "mains": [
-            {
-              "slot": "Hauptspeise 1",
-              "name": "Indisches \"Chicken 65\"",
-              "desc": "Basmatireis | Brokkolini",
-              "int": 7.7,
-              "ext": 14.9
-            },
-            {
-              "slot": "Hauptspeise 2",
-              "name": "Kalbsbutterschnitzel",
-              "desc": "Erdäpfelmousseline | Buttergemüse",
-              "int": 8.6,
-              "ext": 16.8
-            },
-            {
-              "slot": "Vegetarisch / Vegan",
-              "name": "Sizilianische Caponata",
-              "desc": "Tomaten-Melanzani Salsa | Kapern&Oliven",
-              "int": 6.7,
-              "ext": 11.6
-            }
-          ],
-          "desserts": [
-            {
-              "name": "Mohnkuchen",
-              "int": 3.1,
-              "ext": 5.0
-            },
-            {
-              "name": "Weißes Schokoladen Mousse",
-              "int": 4.3,
-              "ext": 5.4
-            }
-          ]
-        },
-        {
-          "date": "2026-12-08",
-          "weekday": "Dienstag",
-          "soup": null,
-          "salads": [],
-          "mains": [],
-          "desserts": []
-        },
-        {
-          "date": "2026-12-09",
-          "weekday": "Mittwoch",
-          "soup": {
-            "name": "Kichererbsen-Tomatensuppe",
-            "desc": "Oliven Labneh",
-            "int": 2.5,
-            "ext": 5.0
-          },
-          "salads": [
-            {
-              "name": "Prosciutto-Birnen-Gorgonzola Salat",
-              "desc": ""
-            },
-            {
-              "name": "Süßkartoffel Salat | Quinoa-Ingwer-Labneh",
-              "desc": ""
-            },
-            {
-              "name": "Mini Pokebowl | Tofu",
-              "desc": ""
-            },
-            {
-              "name": "Gartenfrischer Blattsalat",
-              "desc": ""
-            }
-          ],
-          "mains": [
-            {
-              "slot": "Hauptspeise 1",
-              "name": "Altwiener Erdäpfel Gulasch",
-              "desc": "Sauerrahm | Speck",
-              "int": 7.4,
-              "ext": 14.4
-            },
-            {
-              "slot": "Hauptspeise 2",
-              "name": "Landhuhnbrust",
-              "desc": "Chorizzo Bohnen | Erdäpfel Gratin",
-              "int": 8.6,
-              "ext": 16.8
-            },
-            {
-              "slot": "Vegetarisch / Vegan",
-              "name": "Süßkartoffel-Ananascurry",
-              "desc": "Vollkornreis",
-              "int": 6.7,
-              "ext": 11.6
-            },
-            {
-              "slot": "Special",
-              "name": "Asia Wok",
-              "desc": "Rinderfiletspitzen | Eiernudel",
-              "int": 7.7,
-              "ext": 14.9
-            }
-          ],
-          "desserts": [
-            {
-              "name": "Käsekuchen",
-              "int": 3.1,
-              "ext": 5.0
-            },
-            {
-              "name": "Veganes Joghurt",
-              "int": 4.3,
-              "ext": 5.4
-            }
-          ]
-        },
-        {
-          "date": "2026-12-10",
-          "weekday": "Donnerstag",
-          "soup": {
-            "name": "Rindsuppe",
-            "desc": "Frittaten | Schnittlauch",
-            "int": 2.5,
-            "ext": 5.0
-          },
-          "salads": [
-            {
-              "name": "Prosciutto-Birnen-Gorgonzola Salat",
-              "desc": ""
-            },
-            {
-              "name": "Süßkartoffel Salat | Quinoa-Ingwer-Labneh",
-              "desc": ""
-            },
-            {
-              "name": "Mini Pokebowl | Tofu",
-              "desc": ""
-            },
-            {
-              "name": "Gartenfrischer Blattsalat",
-              "desc": ""
-            }
-          ],
-          "mains": [
-            {
-              "slot": "Hauptspeise 1",
-              "name": "Chili Chicken",
-              "desc": "Wok-Gemüse | Jasminreis",
-              "int": 7.7,
-              "ext": 14.9
-            },
-            {
-              "slot": "Hauptspeise 2",
-              "name": "Gegrillter Lachs",
-              "desc": "Gemüse | Süßkartoffelmousseline | Salsa",
-              "int": 9.4,
-              "ext": 18.2
-            },
-            {
-              "slot": "Vegetarisch / Vegan",
-              "name": "Planted Beef Wrap",
-              "desc": "Pommes | Gemüse | vegane Chili-Mayo",
-              "int": 6.7,
-              "ext": 11.6
-            },
-            {
-              "slot": "Special",
-              "name": "Apfelstrudel",
-              "desc": "Vanillesauce",
-              "int": 5.0,
-              "ext": 9.7
-            }
-          ],
-          "desserts": [
-            {
-              "name": "Punschkrapfen Schnitte",
-              "int": 3.1,
-              "ext": 5.0
-            },
-            {
-              "name": "Crunchy Chocolate Mousse",
-              "int": 4.3,
-              "ext": 5.4
-            }
-          ]
-        },
-        {
-          "date": "2026-12-11",
-          "weekday": "Freitag",
-          "soup": {
-            "name": "Grüne Spargelcreme Suppe",
-            "desc": "Weißbrot Croutons",
-            "int": 2.5,
-            "ext": 5.0
-          },
-          "salads": [
-            {
-              "name": "Gartenfrischer Blattsalat",
-              "desc": ""
-            }
-          ],
-          "mains": [
-            {
-              "slot": "Hauptspeise 1",
-              "name": "Gebratener Kabeljau",
-              "desc": "Melanzani Tatare I Harissaöl",
-              "int": 9.4,
-              "ext": 18.2
-            },
-            {
-              "slot": "Hauptspeise 2",
-              "name": "Saltimbocca von der Landhuhnbrust",
-              "desc": "Cremige Polenta | Brokkolini",
-              "int": 7.4,
-              "ext": 14.4
-            },
-            {
-              "slot": "Vegetarisch / Vegan",
-              "name": "Tandoori Gemüse",
-              "desc": "Pulao Reis",
-              "int": 6.7,
-              "ext": 11.6
-            }
-          ],
-          "desserts": [
-            {
-              "name": "Mascarpone-Torte",
-              "int": 3.1,
-              "ext": 5.0
-            },
-            {
-              "name": "Grießpudding",
-              "int": 4.3,
-              "ext": 5.4
-            }
-          ]
-        }
-      ]
-    },
     {
       "week_start": "2026-12-14",
       "days": [
@@ -594,6 +327,159 @@
               "ext": 5.4
             }
           ]
+        }
+      ]
+    },
+    {
+      "week_start": "2026-12-21",
+      "days": [
+        {
+          "date": "2026-12-21",
+          "weekday": "Montag",
+          "soup": {
+            "name": "Broccoli Erbsen Suppe",
+            "desc": "Schwarzbrot Croutons",
+            "int": 2.5,
+            "ext": 5.0
+          },
+          "salads": [
+            {
+              "name": "Gartenfrischer Blattsalat",
+              "desc": ""
+            }
+          ],
+          "mains": [
+            {
+              "slot": "Hauptspeise 2",
+              "name": "Gelbes Hühner Curry",
+              "desc": "Jasmin Reis | Zucchini",
+              "int": 7.4,
+              "ext": 14.4
+            },
+            {
+              "slot": "Vegetarisch / Vegan",
+              "name": "Melanzani Lasagne",
+              "desc": "Tomatensalsa",
+              "int": 6.7,
+              "ext": 11.6
+            }
+          ],
+          "desserts": [
+            {
+              "name": "Schokoladen–Bananenkuchen",
+              "int": 3.1,
+              "ext": 5.0
+            },
+            {
+              "name": "Noisette Mousse",
+              "int": 4.3,
+              "ext": 5.4
+            }
+          ]
+        },
+        {
+          "date": "2026-12-22",
+          "weekday": "Dienstag",
+          "soup": {
+            "name": "Rindsuppe",
+            "desc": "Kaiserschöberl | Schnittlauch",
+            "int": 2.5,
+            "ext": 5.0
+          },
+          "salads": [
+            {
+              "name": "Gartenfrischer Blattsalat",
+              "desc": ""
+            }
+          ],
+          "mains": [
+            {
+              "slot": "Hauptspeise 1",
+              "name": "Backhendlbrust",
+              "desc": "Petersilien Erdäpfel | Zitrone",
+              "int": 8.6,
+              "ext": 16.8
+            },
+            {
+              "slot": "Vegetarisch / Vegan",
+              "name": "Linsen Spinat Curry",
+              "desc": "Basmatireis | Karfiol",
+              "int": 6.7,
+              "ext": 11.6
+            }
+          ],
+          "desserts": [
+            {
+              "name": "Traditionelles Tiramisu",
+              "int": 3.1,
+              "ext": 5.0
+            },
+            {
+              "name": "Zimt-Apfelkuchen",
+              "int": 4.3,
+              "ext": 5.4
+            }
+          ]
+        },
+        {
+          "date": "2026-12-23",
+          "weekday": "Mittwoch",
+          "soup": {
+            "name": "Süßkartoffel Suppe",
+            "desc": "Limetten Kokosnuss Joghurt",
+            "int": 2.5,
+            "ext": 5.0
+          },
+          "salads": [
+            {
+              "name": "Gartenfrischer Blattsalat",
+              "desc": ""
+            }
+          ],
+          "mains": [
+            {
+              "slot": "Hauptspeise 2",
+              "name": "Chicken Tikka Masala",
+              "desc": "Safran Reis | Gurken Raita",
+              "int": 7.4,
+              "ext": 14.4
+            },
+            {
+              "slot": "Vegetarisch / Vegan",
+              "name": "Gemüse Tagine",
+              "desc": "Süßkartoffel I Couscous",
+              "int": 6.7,
+              "ext": 11.6
+            }
+          ],
+          "desserts": [
+            {
+              "name": "Zwetschken Kuchen",
+              "int": 3.1,
+              "ext": 5.0
+            },
+            {
+              "name": "Erdbeer-Kokos Tapioka",
+              "int": 4.3,
+              "ext": 5.4
+            }
+          ]
+        },
+        {
+          "date": "2026-12-24",
+          "weekday": "Donnerstag",
+          "soup": null,
+          "salads": [],
+          "mains": [],
+          "desserts": []
+        },
+        {
+          "date": "2026-12-25",
+          "weekday": "Freitag",
+          "soup": null,
+          "salads": [],
+          "mains": [],
+          "desserts": []
         }
       ]
     }
