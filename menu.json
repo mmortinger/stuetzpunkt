@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-15T07:37:37.263568+00:00",
+  "scraped_at": "2026-12-15T23:02:02.174966+00:00",
   "weeks": [
     {
       "week_start": "2026-12-14",
@@ -118,10 +118,10 @@
             },
             {
               "slot": "Special",
-              "name": "Schweinsschnitzel",
-              "desc": "Petersilienkartoffel",
-              "int": 8.6,
-              "ext": 16.8
+              "name": "Gedämpfter Kabeljau",
+              "desc": "Gemüse | Cous Cous | Zitronen DillSauce",
+              "int": 9.4,
+              "ext": 18.2
             }
           ],
           "desserts": [
@@ -350,23 +350,23 @@
           ],
           "mains": [
             {
-              "slot": "Hauptspeise 2",
-              "name": "Gelbes Hühner Curry",
-              "desc": "Jasmin Reis | Zucchini",
+              "slot": "Hauptspeise 1",
+              "name": "Gelbes Thai Hühner Curry",
+              "desc": "Jasmin Reis",
               "int": 7.4,
               "ext": 14.4
             },
             {
               "slot": "Vegetarisch / Vegan",
               "name": "Melanzani Lasagne",
-              "desc": "Tomatensalsa",
+              "desc": "Tomatensalsa | Basilikum",
               "int": 6.7,
               "ext": 11.6
             }
           ],
           "desserts": [
             {
-              "name": "Schokoladen–Bananenkuchen",
+              "name": "Rudi`s Schokoladen – Bananenkuchen",
               "int": 3.1,
               "ext": 5.0
             },
@@ -415,7 +415,7 @@
               "ext": 5.0
             },
             {
-              "name": "Zimt-Apfelkuchen",
+              "name": "Amerikanischer Zimt-Apfelkuchen",
               "int": 4.3,
               "ext": 5.4
             }
@@ -426,7 +426,7 @@
           "weekday": "Mittwoch",
           "soup": {
             "name": "Süßkartoffel Suppe",
-            "desc": "Limetten Kokosnuss Joghurt",
+            "desc": "Limetten - Joghurt",
             "int": 2.5,
             "ext": 5.0
           },
@@ -438,7 +438,7 @@
           ],
           "mains": [
             {
-              "slot": "Hauptspeise 2",
+              "slot": "Hauptspeise 1",
               "name": "Chicken Tikka Masala",
               "desc": "Safran Reis | Gurken Raita",
               "int": 7.4,
@@ -446,15 +446,15 @@
             },
             {
               "slot": "Vegetarisch / Vegan",
-              "name": "Gemüse Tagine",
-              "desc": "Süßkartoffel I Couscous",
+              "name": "Kichererbsen Tagine",
+              "desc": "Gemüse I Bulgur",
               "int": 6.7,
               "ext": 11.6
             }
           ],
           "desserts": [
             {
-              "name": "Zwetschken Kuchen",
+              "name": "Mandel Zwetschken Kuchen",
               "int": 3.1,
               "ext": 5.0
             },
